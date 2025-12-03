@@ -1,0 +1,111 @@
+/* --- CÀI ĐẶT CHUNG (RESET) --- */
+body {
+    /* Giữ nguyên ảnh nền Gấu và Trăng, nó hoạt động tốt trên Dark Mode */
+    background-image: url('https://i.pinimg.com/736x/82/72/7a/82727a61d1e434771765c9704e6c3886.jpg'); 
+    background-size: cover; 
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    background-color: #121212; /* Màu dự phòng nếu ảnh không tải được (Đen sẫm) */
+    
+    font-family: 'Comic Sans MS', cursive, sans-serif; 
+    margin: 0;
+    text-align: center;
+}
+
+/* --- ĐỊNH DẠNG TEXT --- */
+h1 {
+    font-family: 'Arial Rounded MT Bold', sans-serif;
+    color: #FFC107; /* Vàng hổ phách - Nổi bật trên nền tối */
+    text-align: center;
+    padding-top: 20px;
+    animation: glow 1.5s infinite alternate;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); /* Bóng chữ tối nhẹ */
+}
+
+h2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #81C784; /* Xanh lá nhạt - Màu nhẹ nhàng */
+    text-align: center;
+    font-style: italic;
+}
+
+p {
+    font-family: 'Courier New', Courier, monospace;
+    color: #E0E0E0; /* Xám trắng - Rất rõ trên nền tối */
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/* --- KHỐI HỘP ĐẶC BIỆT --- */
+
+/* BOX: Chứa câu "Bé ơiiii! Ngủ đi..." */
+.box {
+    width: 90%;
+    max-width: 600px;
+    height: 80px;
+    margin: 20px auto;
+    background-color: rgba(50, 50, 50, 0.95); /* Nền Xám đậm gần như đen, nhưng rõ ràng hơn */
+    border-radius: 40px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); 
+    position: relative;
+    
+    /* CĂN CHỈNH NỘI DUNG */
+    line-height: 80px;
+    font-size: 30px;
+    color: #FF8A65; /* Cam sáng - Rất nổi bật */
+    font-weight: bold;
+    text-shadow: 1px 1px 2px #000; 
+}
+
+/* CONTAINER ẢNH GẤU LỚN */
+.container {
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* HỘP MESSAGE "RECTANGLE" */
+.rectangle {
+    width: 280px;
+    height: 280px;
+    background-color: rgba(70, 70, 70, 0.9); /* Nền Xám đậm */
+    margin: 30px auto;
+    border: 5px solid #FFECB3; /* Viền Vàng kem - Rất rõ */
+    border-radius: 20px;
+    
+    /* CĂN CHỈNH NỘI DUNG */
+    font-size: 22px;
+    color: white; /* Chữ trắng */
+    padding: 15px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: 1.5;
+    text-shadow: 1px 1px 3px #000;
+}
+
+.rectangle a {
+    color: #4FC3F7; /* Màu link Xanh da trời sáng */
+    margin-top: 10px;
+    font-weight: bold;
+    text-decoration: none; 
+    border-bottom: 2px dashed #4FC3F7;
+    padding-bottom: 2px;
+}
+
+/* --- FOOTER --- */
+.footer {
+    width: 100%;
+    height: 40px;
+    background-color: #000000; /* Đen tuyền */
+    color: #FFFFFF; /* Trắng tinh */
+    text-align: center;
+    line-height: 40px;
+    font-size: 16px;
+    margin-top: 30px;
+}
+
+/* --- ANIM
